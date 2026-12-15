@@ -213,3 +213,10 @@ Two other cases where free space lags: apps still holding deleted files open (qu
 - Make sure tools like `flutter` or `brew` are installed and added to your system PATH.
 - On macOS/Linux, check PATH with `echo $PATH`.
 - On Windows, check Environment Variables in System Settings.
+
+---
+
+## 📱 Other Indie Apps
+
+- **[PURE: Simple Video Player](https://pureapp.vercel.app/)** — Paste any shared video link (YouTube, IG, X, Reddit, TeraBox, MP4/HLS) and play in HD with zero browser pop-ups or login (iOS & Android).
+- **[OneTap AI: Photo Prompts](https://onetapaiiamges.vercel.app/)** — Curated AI photo prompts with visual previews and 1-tap copy for ChatGPT, Gemini & Midjourney (Android & Web).
